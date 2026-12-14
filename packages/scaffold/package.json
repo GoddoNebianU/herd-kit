@@ -1,0 +1,18 @@
+{
+  "name": "@herd/scaffold",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Template generator and drift checker for herd game repositories.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli.ts"
+  },
+  "bin": {
+    "herd-scaffold": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "bun build ./src/index.ts --outdir dist --target node --format esm"
+  }
+}

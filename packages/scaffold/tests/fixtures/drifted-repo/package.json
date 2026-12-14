@@ -1,0 +1,13 @@
+{
+  "name": "fixture-game",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A fixture game.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit && bun test",
+    "test": "bun test"
+  }
+}

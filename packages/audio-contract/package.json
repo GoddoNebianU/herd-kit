@@ -1,0 +1,14 @@
+{
+  "name": "@herd/audio-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Audio manifest and loader interface types. Each engine supplies its own adapter.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "bun build ./src/index.ts --outdir dist --target node --format esm"
+  }
+}
